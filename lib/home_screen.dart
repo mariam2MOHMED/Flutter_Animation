@@ -14,9 +14,12 @@ import 'package:animation_practise/implicit_animation/examples/custom_button_loa
 import 'package:animation_practise/implicit_animation/examples/dynamic_popus.dart';
 import 'package:animation_practise/implicit_animation/examples/expanding_user_profile.dart';
 import 'package:animation_practise/implicit_animation/examples/selected_item_example.dart';
+import 'package:animation_practise/implicit_animation/tween_animation/animation_builder.dart';
 import 'package:flutter/material.dart';
 
 import 'implicit_animation/animated_foo_widget/animated_positional_directional.dart';
+import 'implicit_animation/tween_animation/diffcult_tween.dart';
+import 'implicit_animation/tween_animation/text_style_tween.dart';
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
 
@@ -97,8 +100,11 @@ class _HomeScreenState extends State<HomeScreen> {
     // ),
     //  AnimatedCrossFadeExample(isFirst: isFirst),
     //  AnimatedDefaultTextStyleExample(isClicked: isClicked),
-     AnimatedPositionalDirectionalExample(isClicked: isClicked),
-     const SizedBox(height: 24.0,),
+    //  AnimatedPositionalDirectionalExample(isClicked: isClicked),
+    //  TweenAnimationBuilderExample3()
+    //  BuildContainerTween()
+     TextStyleTween1(),
+const SizedBox(height: 24.0,),
      ElevatedButton(onPressed: (){
        // if(top==50 && right==30){
        //   top=20;

@@ -1,5 +1,9 @@
 import 'package:flutter/material.dart';
 //switch between two widget
+
+//excludeBottomFocus يعني:
+//
+// هل تمنع الودجت المخفية (اللي تحت) من استقبال الـ focus أثناء الـ crossfade أم لا.
 class AnimatedCrossFadeExample extends StatelessWidget {
   const AnimatedCrossFadeExample({super.key, required this.isFirst});
 final bool isFirst;
