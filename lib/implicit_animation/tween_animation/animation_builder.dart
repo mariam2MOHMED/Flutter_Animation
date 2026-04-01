@@ -39,8 +39,8 @@ class TweenAnimationBuilderExample1 extends StatelessWidget {
         });
   }
 }
-class TweenAnimationBuilderExample2 extends StatelessWidget {
-  const TweenAnimationBuilderExample2({super.key});
+class TweenAnimationBuilderColorExample extends StatelessWidget {
+  const TweenAnimationBuilderColorExample({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -65,8 +65,8 @@ class TweenAnimationBuilderExample2 extends StatelessWidget {
   }
 }
 //build container tween
-class TweenAnimationBuilderExample3 extends StatelessWidget {
-  const TweenAnimationBuilderExample3({super.key});
+class TweenAnimationBuilderOpacityExample extends StatelessWidget {
+  const TweenAnimationBuilderOpacityExample({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -83,5 +83,25 @@ class TweenAnimationBuilderExample3 extends StatelessWidget {
               color: Colors.white,fontWeight: FontWeight.bold,
               fontSize: 30.0
           ),));
+  }
+}
+class AligmentTweenExample extends StatelessWidget {
+  const AligmentTweenExample({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return TweenAnimationBuilder(tween: AlignmentTween(
+      begin: Alignment.topCenter,
+      end: Alignment.bottomLeft
+    ), duration: Duration(
+      seconds: 2
+    ), builder: (context,value,child){
+      return Align(
+        alignment: value,
+        child: FlutterLogo(
+          size: 300.0,
+        ),
+      );
+    });
   }
 }
